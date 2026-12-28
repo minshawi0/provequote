@@ -22,15 +22,15 @@ FAIL
 Python 3.10 or newer. For the command line, use [uv](https://docs.astral.sh/uv/) or [pipx](https://pipx.pypa.io/):
 
 ```bash
-uv tool install git+https://github.com/minshawi0/provequote
+uv tool install provequote
 # or
-pipx install git+https://github.com/minshawi0/provequote
+pipx install provequote
 ```
 
 To use it in your Python code, install it inside a virtual environment:
 
 ```bash
-pip install git+https://github.com/minshawi0/provequote
+pip install provequote
 ```
 
 If `pip` answers `externally-managed-environment` (Ubuntu, Debian and others), you are outside a virtual environment:
