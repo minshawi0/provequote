@@ -19,11 +19,22 @@ FAIL
 
 ## Install
 
-Python 3.10 or newer:
+Python 3.10 or newer. For the command line, use [uv](https://docs.astral.sh/uv/) or [pipx](https://pipx.pypa.io/):
+
+```bash
+uv tool install git+https://github.com/minshawi0/provequote
+# or
+pipx install git+https://github.com/minshawi0/provequote
+```
+
+To use it in your Python code, install it inside a virtual environment:
 
 ```bash
 pip install git+https://github.com/minshawi0/provequote
 ```
+
+If `pip` answers `externally-managed-environment` (Ubuntu, Debian and others), you are outside a virtual environment:
+use one of the two commands above.
 
 ## Use it in Python
 
