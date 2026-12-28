@@ -85,7 +85,8 @@ uv run ruff check .
 uv run pytest
 ```
 
-Found a way past the URL checks? Please report it privately to the owner of this repo rather than in a public issue.
+Found a way past the URL checks? Please [report it privately](https://github.com/minshawi0/provequote/security/advisories/new)
+rather than in a public issue.
 
 ## License
 
